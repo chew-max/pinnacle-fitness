@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", async function verifyPayment() {
     document.getElementById("payment-spinner").hidden = true;
     document.getElementById("payment-title").textContent = "Payment confirmation pending.";
     document.getElementById("payment-message").textContent = message;
-    document.getElementById("payment-notice").textContent = "Please check your email for an order confirmation or contact customer support before submitting another payment.";
+    document.getElementById("payment-notice").textContent = "Please do not submit another payment. You will receive an order confirmation email once your payment has been successfully processed.";
   }
 
   if (!token || token.length < 32 || token.length > 200 || !config.orderStatusEndpoint || !config.successUrl || !config.failedUrl) {
@@ -100,6 +100,6 @@ document.addEventListener("DOMContentLoaded", async function verifyPayment() {
     if (Date.now() < deadline) await new Promise(resolve => setTimeout(resolve, Math.min(2000, deadline - Date.now())));
   }
 
-  showUnconfirmed("Your payment is taking longer than expected to confirm.");
+  showUnconfirmed("Please allow us a little more time to process and confirm your payment.");
 });
 </script>
