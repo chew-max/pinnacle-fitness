@@ -2518,8 +2518,8 @@
   "FLH-001": {
     "product_id": "FLH-001",
     "name": "Faith Leather Patch Cap | Baseball Hat with Rectangular Patch",
-    "price": 0.01,
-    "price_cents": 1,
+    "price": 34.99,
+    "price_cents": 3499,
     "option_names": [
       "size",
       "color",
