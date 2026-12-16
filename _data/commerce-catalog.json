@@ -1613,18 +1613,13 @@
   "WWW-001": {
     "product_id": "WWW-001",
     "name": "Wake Up, Worship & Workout T-Shirt | Graphic Back Text Tee",
-    "price": 29.99,
-    "price_cents": 2999,
+    "price": 34.99,
+    "price_cents": 3499,
     "option_names": [
-      "color",
-      "size"
+      "size",
+      "color"
     ],
     "option_values": {
-      "color": [
-        "Red",
-        "Sport Grey",
-        "Ash"
-      ],
       "size": [
         "XL",
         "M",
@@ -1634,213 +1629,218 @@
         "3XL",
         "4XL",
         "5XL"
+      ],
+      "color": [
+        "Red",
+        "Sport Grey",
+        "Ash"
       ]
     },
     "variant_index": {
-      "Red||XL": {
-        "sku": "WWW-001-RED-XL",
-        "price": 29.99,
-        "price_cents": 2999,
+      "XL||Red": {
+        "sku": "WWW-001-XL-RED",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
-          "color": "Red",
-          "size": "XL"
+          "size": "XL",
+          "color": "Red"
         },
         "available": true
       },
-      "Sport Grey||XL": {
-        "sku": "WWW-001-SPORT-GREY-XL",
-        "price": 29.99,
-        "price_cents": 2999,
+      "XL||Sport Grey": {
+        "sku": "WWW-001-XL-SPORT-GREY",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
-          "color": "Sport Grey",
-          "size": "XL"
+          "size": "XL",
+          "color": "Sport Grey"
         },
         "available": true
       },
-      "Red||M": {
+      "M||Red": {
         "sku": "WWW-001-RED-M",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Red",
           "size": "M"
         },
         "available": true
       },
-      "Ash||XL": {
+      "XL||Ash": {
         "sku": "WWW-001-ASH-XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "XL"
         },
         "available": true
       },
-      "Ash||S": {
+      "S||Ash": {
         "sku": "WWW-001-ASH-S",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "S"
         },
         "available": true
       },
-      "Sport Grey||M": {
+      "M||Sport Grey": {
         "sku": "WWW-001-SPORT-GREY-M",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Sport Grey",
           "size": "M"
         },
         "available": true
       },
-      "Ash||L": {
+      "L||Ash": {
         "sku": "WWW-001-ASH-L",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "L"
         },
         "available": true
       },
-      "Ash||M": {
+      "M||Ash": {
         "sku": "WWW-001-ASH-M",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "M"
         },
         "available": true
       },
-      "Red||S": {
-        "sku": "WWW-001-RED-S",
-        "price": 29.99,
-        "price_cents": 2999,
+      "S||Red": {
+        "sku": "WWW-001-S-RED",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
-          "color": "Red",
-          "size": "S"
+          "size": "S",
+          "color": "Red"
         },
         "available": true
       },
-      "Sport Grey||L": {
-        "sku": "WWW-001-SPORT-GREY-L",
-        "price": 29.99,
-        "price_cents": 2999,
+      "L||Sport Grey": {
+        "sku": "WWW-001-L-SPORT-GREY",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
-          "color": "Sport Grey",
-          "size": "L"
+          "size": "L",
+          "color": "Sport Grey"
         },
         "available": true
       },
-      "Red||L": {
+      "L||Red": {
         "sku": "WWW-001-RED-L",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Red",
           "size": "L"
         },
         "available": true
       },
-      "Sport Grey||S": {
+      "S||Sport Grey": {
         "sku": "WWW-001-SPORT-GREY-S",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Sport Grey",
           "size": "S"
         },
         "available": true
       },
-      "Sport Grey||2XL": {
+      "2XL||Sport Grey": {
         "sku": "WWW-001-SPORT-GREY-2XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Sport Grey",
           "size": "2XL"
         },
         "available": true
       },
-      "Ash||2XL": {
+      "2XL||Ash": {
         "sku": "WWW-001-ASH-2XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "2XL"
         },
         "available": true
       },
-      "Red||2XL": {
+      "2XL||Red": {
         "sku": "WWW-001-RED-2XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Red",
           "size": "2XL"
         },
         "available": true
       },
-      "Ash||3XL": {
+      "3XL||Ash": {
         "sku": "WWW-001-ASH-3XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "3XL"
         },
         "available": true
       },
-      "Sport Grey||3XL": {
+      "3XL||Sport Grey": {
         "sku": "WWW-001-SPORT-GREY-3XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Sport Grey",
           "size": "3XL"
         },
         "available": true
       },
-      "Sport Grey||4XL": {
+      "4XL||Sport Grey": {
         "sku": "WWW-001-SPORT-GREY-4XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Sport Grey",
           "size": "4XL"
         },
         "available": true
       },
-      "Ash||4XL": {
+      "4XL||Ash": {
         "sku": "WWW-001-ASH-4XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "4XL"
         },
         "available": true
       },
-      "Sport Grey||5XL": {
-        "sku": "WWW-001-SPORT-GREY-5XL",
-        "price": 29.99,
-        "price_cents": 2999,
+      "5XL||Sport Grey": {
+        "sku": "WWW-001-5XL-SPORT-GREY",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
-          "color": "Sport Grey",
-          "size": "5XL"
+          "size": "5XL",
+          "color": "Sport Grey"
         },
         "available": true
       },
-      "Ash||5XL": {
+      "5XL||Ash": {
         "sku": "WWW-001-ASH-5XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "5XL"
@@ -1850,29 +1850,29 @@
     },
     "variants": [
       {
-        "sku": "WWW-001-RED-XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "WWW-001-XL-RED",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
-          "color": "Red",
-          "size": "XL"
+          "size": "XL",
+          "color": "Red"
         },
         "available": true
       },
       {
-        "sku": "WWW-001-SPORT-GREY-XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "WWW-001-XL-SPORT-GREY",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
-          "color": "Sport Grey",
-          "size": "XL"
+          "size": "XL",
+          "color": "Sport Grey"
         },
         "available": true
       },
       {
         "sku": "WWW-001-RED-M",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Red",
           "size": "M"
@@ -1881,8 +1881,8 @@
       },
       {
         "sku": "WWW-001-ASH-XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "XL"
@@ -1891,8 +1891,8 @@
       },
       {
         "sku": "WWW-001-ASH-S",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "S"
@@ -1901,8 +1901,8 @@
       },
       {
         "sku": "WWW-001-SPORT-GREY-M",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Sport Grey",
           "size": "M"
@@ -1911,8 +1911,8 @@
       },
       {
         "sku": "WWW-001-ASH-L",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "L"
@@ -1921,8 +1921,8 @@
       },
       {
         "sku": "WWW-001-ASH-M",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "M"
@@ -1930,29 +1930,29 @@
         "available": true
       },
       {
-        "sku": "WWW-001-RED-S",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "WWW-001-S-RED",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
-          "color": "Red",
-          "size": "S"
+          "size": "S",
+          "color": "Red"
         },
         "available": true
       },
       {
-        "sku": "WWW-001-SPORT-GREY-L",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "WWW-001-L-SPORT-GREY",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
-          "color": "Sport Grey",
-          "size": "L"
+          "size": "L",
+          "color": "Sport Grey"
         },
         "available": true
       },
       {
         "sku": "WWW-001-RED-L",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Red",
           "size": "L"
@@ -1961,8 +1961,8 @@
       },
       {
         "sku": "WWW-001-SPORT-GREY-S",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Sport Grey",
           "size": "S"
@@ -1971,8 +1971,8 @@
       },
       {
         "sku": "WWW-001-SPORT-GREY-2XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Sport Grey",
           "size": "2XL"
@@ -1981,8 +1981,8 @@
       },
       {
         "sku": "WWW-001-ASH-2XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "2XL"
@@ -1991,8 +1991,8 @@
       },
       {
         "sku": "WWW-001-RED-2XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Red",
           "size": "2XL"
@@ -2001,8 +2001,8 @@
       },
       {
         "sku": "WWW-001-ASH-3XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "3XL"
@@ -2011,8 +2011,8 @@
       },
       {
         "sku": "WWW-001-SPORT-GREY-3XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Sport Grey",
           "size": "3XL"
@@ -2021,8 +2021,8 @@
       },
       {
         "sku": "WWW-001-SPORT-GREY-4XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Sport Grey",
           "size": "4XL"
@@ -2031,8 +2031,8 @@
       },
       {
         "sku": "WWW-001-ASH-4XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "4XL"
@@ -2040,19 +2040,19 @@
         "available": true
       },
       {
-        "sku": "WWW-001-SPORT-GREY-5XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "WWW-001-5XL-SPORT-GREY",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
-          "color": "Sport Grey",
-          "size": "5XL"
+          "size": "5XL",
+          "color": "Sport Grey"
         },
         "available": true
       },
       {
         "sku": "WWW-001-ASH-5XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Ash",
           "size": "5XL"
@@ -2589,8 +2589,8 @@
   "GPP-001": {
     "product_id": "GPP-001",
     "name": "Faith God Put in Power Through Suffering Sports Jersey",
-    "price": 39.99,
-    "price_cents": 3999,
+    "price": 44.99,
+    "price_cents": 4499,
     "option_names": [
       "size"
     ],
@@ -2602,8 +2602,8 @@
     "variant_index": {
       "L": {
         "sku": "GPP-001-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "L"
         },
@@ -2613,8 +2613,8 @@
     "variants": [
       {
         "sku": "GPP-001-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "L"
         },
@@ -2625,8 +2625,8 @@
   "GPP-002": {
     "product_id": "GPP-002",
     "name": "Faith God Put in Power Through Suffering Sports Jersey",
-    "price": 39.99,
-    "price_cents": 3999,
+    "price": 44.99,
+    "price_cents": 4499,
     "option_names": [
       "size"
     ],
@@ -2638,8 +2638,8 @@
     "variant_index": {
       "L": {
         "sku": "GPP-002-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "L"
         },
@@ -2649,8 +2649,8 @@
     "variants": [
       {
         "sku": "GPP-002-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "L"
         },
@@ -2661,8 +2661,8 @@
   "GPP-003": {
     "product_id": "GPP-003",
     "name": "God Put Power in Suffering Stonewash Tank Top",
-    "price": 39.99,
-    "price_cents": 3999,
+    "price": 49.99,
+    "price_cents": 4999,
     "option_names": [
       "color",
       "size"
@@ -2683,8 +2683,8 @@
     "variant_index": {
       "Ash Stone||XS": {
         "sku": "GPP-003-ASH-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XS"
@@ -2693,8 +2693,8 @@
       },
       "Ash Stone||XL": {
         "sku": "GPP-003-ASH-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XL"
@@ -2703,8 +2703,8 @@
       },
       "Ash Stone||M": {
         "sku": "GPP-003-ASH-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "M"
@@ -2713,8 +2713,8 @@
       },
       "Ash Stone||S": {
         "sku": "GPP-003-ASH-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "S"
@@ -2723,8 +2723,8 @@
       },
       "Ash Stone||L": {
         "sku": "GPP-003-ASH-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "L"
@@ -2733,8 +2733,8 @@
       },
       "Ash Stone||2XL": {
         "sku": "GPP-003-ASH-STONE-2XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "2XL"
@@ -2745,8 +2745,8 @@
     "variants": [
       {
         "sku": "GPP-003-ASH-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XS"
@@ -2755,8 +2755,8 @@
       },
       {
         "sku": "GPP-003-ASH-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XL"
@@ -2765,8 +2765,8 @@
       },
       {
         "sku": "GPP-003-ASH-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "M"
@@ -2775,8 +2775,8 @@
       },
       {
         "sku": "GPP-003-ASH-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "S"
@@ -2785,8 +2785,8 @@
       },
       {
         "sku": "GPP-003-ASH-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "L"
@@ -2795,8 +2795,8 @@
       },
       {
         "sku": "GPP-003-ASH-STONE-2XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "2XL"
@@ -2808,8 +2808,8 @@
   "PWM-001": {
     "product_id": "PWM-001",
     "name": "Pain Woke Me Up Stonewash Tank Top",
-    "price": 39.99,
-    "price_cents": 3999,
+    "price": 49.99,
+    "price_cents": 4999,
     "option_names": [
       "color",
       "size"
@@ -2830,8 +2830,8 @@
     "variant_index": {
       "Ash Stone||XS": {
         "sku": "PWM-001-ASH-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XS"
@@ -2840,8 +2840,8 @@
       },
       "Orchid Stone||L": {
         "sku": "PWM-001-ORCHID-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "L"
@@ -2850,8 +2850,8 @@
       },
       "Orchid Stone||M": {
         "sku": "PWM-001-ORCHID-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "M"
@@ -2860,8 +2860,8 @@
       },
       "Ash Stone||XL": {
         "sku": "PWM-001-ASH-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XL"
@@ -2870,8 +2870,8 @@
       },
       "Ash Stone||M": {
         "sku": "PWM-001-ASH-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "M"
@@ -2880,8 +2880,8 @@
       },
       "Orchid Stone||XS": {
         "sku": "PWM-001-ORCHID-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "XS"
@@ -2890,8 +2890,8 @@
       },
       "Ash Stone||S": {
         "sku": "PWM-001-ASH-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "S"
@@ -2900,8 +2900,8 @@
       },
       "Orchid Stone||XL": {
         "sku": "PWM-001-ORCHID-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "XL"
@@ -2910,8 +2910,8 @@
       },
       "Ash Stone||L": {
         "sku": "PWM-001-ASH-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "L"
@@ -2920,8 +2920,8 @@
       },
       "Orchid Stone||S": {
         "sku": "PWM-001-ORCHID-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "S"
@@ -2932,8 +2932,8 @@
     "variants": [
       {
         "sku": "PWM-001-ASH-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XS"
@@ -2942,8 +2942,8 @@
       },
       {
         "sku": "PWM-001-ORCHID-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "L"
@@ -2952,8 +2952,8 @@
       },
       {
         "sku": "PWM-001-ORCHID-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "M"
@@ -2962,8 +2962,8 @@
       },
       {
         "sku": "PWM-001-ASH-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XL"
@@ -2972,8 +2972,8 @@
       },
       {
         "sku": "PWM-001-ASH-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "M"
@@ -2982,8 +2982,8 @@
       },
       {
         "sku": "PWM-001-ORCHID-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "XS"
@@ -2992,8 +2992,8 @@
       },
       {
         "sku": "PWM-001-ASH-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "S"
@@ -3002,8 +3002,8 @@
       },
       {
         "sku": "PWM-001-ORCHID-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "XL"
@@ -3012,8 +3012,8 @@
       },
       {
         "sku": "PWM-001-ASH-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "L"
@@ -3022,8 +3022,8 @@
       },
       {
         "sku": "PWM-001-ORCHID-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "S"
@@ -3035,8 +3035,8 @@
   "TFF-008": {
     "product_id": "TFF-008",
     "name": "Tattoos Fitness Faith Stonewash Tank Top",
-    "price": 39.99,
-    "price_cents": 3999,
+    "price": 49.99,
+    "price_cents": 4999,
     "option_names": [
       "color",
       "size"
@@ -3057,8 +3057,8 @@
     "variant_index": {
       "Ash Stone||XS": {
         "sku": "TFF-008-ASH-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XS"
@@ -3067,8 +3067,8 @@
       },
       "Orchid Stone||L": {
         "sku": "TFF-008-ORCHID-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "L"
@@ -3077,8 +3077,8 @@
       },
       "Orchid Stone||M": {
         "sku": "TFF-008-ORCHID-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "M"
@@ -3087,8 +3087,8 @@
       },
       "Ash Stone||XL": {
         "sku": "TFF-008-ASH-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XL"
@@ -3097,8 +3097,8 @@
       },
       "Ash Stone||M": {
         "sku": "TFF-008-ASH-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "M"
@@ -3107,8 +3107,8 @@
       },
       "Orchid Stone||XS": {
         "sku": "TFF-008-ORCHID-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "XS"
@@ -3117,8 +3117,8 @@
       },
       "Ash Stone||S": {
         "sku": "TFF-008-ASH-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "S"
@@ -3127,8 +3127,8 @@
       },
       "Orchid Stone||XL": {
         "sku": "TFF-008-ORCHID-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "XL"
@@ -3137,8 +3137,8 @@
       },
       "Ash Stone||L": {
         "sku": "TFF-008-ASH-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "L"
@@ -3147,8 +3147,8 @@
       },
       "Orchid Stone||S": {
         "sku": "TFF-008-ORCHID-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "S"
@@ -3159,8 +3159,8 @@
     "variants": [
       {
         "sku": "TFF-008-ASH-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XS"
@@ -3169,8 +3169,8 @@
       },
       {
         "sku": "TFF-008-ORCHID-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "L"
@@ -3179,8 +3179,8 @@
       },
       {
         "sku": "TFF-008-ORCHID-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "M"
@@ -3189,8 +3189,8 @@
       },
       {
         "sku": "TFF-008-ASH-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XL"
@@ -3199,8 +3199,8 @@
       },
       {
         "sku": "TFF-008-ASH-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "M"
@@ -3209,8 +3209,8 @@
       },
       {
         "sku": "TFF-008-ORCHID-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "XS"
@@ -3219,8 +3219,8 @@
       },
       {
         "sku": "TFF-008-ASH-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "S"
@@ -3229,8 +3229,8 @@
       },
       {
         "sku": "TFF-008-ORCHID-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "XL"
@@ -3239,8 +3239,8 @@
       },
       {
         "sku": "TFF-008-ASH-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "L"
@@ -3249,8 +3249,8 @@
       },
       {
         "sku": "TFF-008-ORCHID-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Orchid Stone",
           "size": "S"
@@ -3259,11 +3259,11 @@
       }
     ]
   },
-  "TFF-009": {
-    "product_id": "TFF-009",
+  "TTF-009": {
+    "product_id": "TTF-009",
     "name": "Christian Cross Crop Top, Vintage Religious Graphic",
-    "price": 29.99,
-    "price_cents": 2999,
+    "price": 34.99,
+    "price_cents": 3499,
     "option_names": [
       "size",
       "color"
@@ -3287,9 +3287,9 @@
     },
     "variant_index": {
       "M||Solid White Blend": {
-        "sku": "TFF-009-M-SOLID-WHITE-BLEND",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-M-SOLID-WHITE-BLEND",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "M",
           "color": "Solid White Blend"
@@ -3297,9 +3297,9 @@
         "available": true
       },
       "L||Solid White Blend": {
-        "sku": "TFF-009-L-SOLID-WHITE-BLEND",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-SOLID-WHITE-BLEND",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Solid White Blend"
@@ -3307,9 +3307,9 @@
         "available": true
       },
       "XL||Solid White Blend": {
-        "sku": "TFF-009-XL-SOLID-WHITE-BLEND",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-XL-SOLID-WHITE-BLEND",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "XL",
           "color": "Solid White Blend"
@@ -3317,9 +3317,9 @@
         "available": true
       },
       "2XL||Solid White Blend": {
-        "sku": "TFF-009-2XL-SOLID-WHITE-BLEND",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-SOLID-WHITE-BLEND",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Solid White Blend"
@@ -3327,9 +3327,9 @@
         "available": true
       },
       "M||Dark Grey Heather": {
-        "sku": "TFF-009-M-DARK-GREY-HEATHER",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-M-DARK-GREY-HEATHER",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "M",
           "color": "Dark Grey Heather"
@@ -3337,9 +3337,9 @@
         "available": true
       },
       "L||Dark Grey Heather": {
-        "sku": "TFF-009-L-DARK-GREY-HEATHER",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-DARK-GREY-HEATHER",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Dark Grey Heather"
@@ -3347,9 +3347,9 @@
         "available": true
       },
       "XL||Dark Grey Heather": {
-        "sku": "TFF-009-XL-DARK-GREY-HEATHER",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-XL-DARK-GREY-HEATHER",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "XL",
           "color": "Dark Grey Heather"
@@ -3357,9 +3357,9 @@
         "available": true
       },
       "2XL||Dark Grey Heather": {
-        "sku": "TFF-009-2XL-DARK-GREY-HEATHER",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-DARK-GREY-HEATHER",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Dark Grey Heather"
@@ -3367,9 +3367,9 @@
         "available": true
       },
       "S||Dark Grey Heather": {
-        "sku": "TFF-009-S-DARK-GREY-HEATHER",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-DARK-GREY-HEATHER",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Dark Grey Heather"
@@ -3377,9 +3377,9 @@
         "available": true
       },
       "S||Solid White Blend": {
-        "sku": "TFF-009-S-SOLID-WHITE-BLEND",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-SOLID-WHITE-BLEND",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Solid White Blend"
@@ -3387,9 +3387,9 @@
         "available": true
       },
       "S||Heather Deep Teal": {
-        "sku": "TFF-009-S-HEATHER-DEEP-TEAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-HEATHER-DEEP-TEAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Heather Deep Teal"
@@ -3397,9 +3397,9 @@
         "available": true
       },
       "S||Heather Dusty Blue": {
-        "sku": "TFF-009-S-HEATHER-DUSTY-BLUE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-HEATHER-DUSTY-BLUE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Heather Dusty Blue"
@@ -3407,9 +3407,9 @@
         "available": true
       },
       "S||Heather Mauve": {
-        "sku": "TFF-009-S-HEATHER-MAUVE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-HEATHER-MAUVE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Heather Mauve"
@@ -3417,9 +3417,9 @@
         "available": true
       },
       "S||Heather True Royal": {
-        "sku": "TFF-009-S-HEATHER-TRUE-ROYAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-HEATHER-TRUE-ROYAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Heather True Royal"
@@ -3427,9 +3427,9 @@
         "available": true
       },
       "M||Heather Deep Teal": {
-        "sku": "TFF-009-M-HEATHER-DEEP-TEAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-M-HEATHER-DEEP-TEAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "M",
           "color": "Heather Deep Teal"
@@ -3437,9 +3437,9 @@
         "available": true
       },
       "M||Heather Mauve": {
-        "sku": "TFF-009-M-HEATHER-MAUVE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-M-HEATHER-MAUVE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "M",
           "color": "Heather Mauve"
@@ -3447,9 +3447,9 @@
         "available": true
       },
       "M||Heather True Royal": {
-        "sku": "TFF-009-M-HEATHER-TRUE-ROYAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-M-HEATHER-TRUE-ROYAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "M",
           "color": "Heather True Royal"
@@ -3457,9 +3457,9 @@
         "available": true
       },
       "L||Heather Deep Teal": {
-        "sku": "TFF-009-L-HEATHER-DEEP-TEAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-HEATHER-DEEP-TEAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Heather Deep Teal"
@@ -3467,9 +3467,9 @@
         "available": true
       },
       "L||Heather Dusty Blue": {
-        "sku": "TFF-009-L-HEATHER-DUSTY-BLUE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-HEATHER-DUSTY-BLUE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Heather Dusty Blue"
@@ -3477,9 +3477,9 @@
         "available": true
       },
       "L||Heather Mauve": {
-        "sku": "TFF-009-L-HEATHER-MAUVE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-HEATHER-MAUVE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Heather Mauve"
@@ -3487,9 +3487,9 @@
         "available": true
       },
       "L||Heather True Royal": {
-        "sku": "TFF-009-L-HEATHER-TRUE-ROYAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-HEATHER-TRUE-ROYAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Heather True Royal"
@@ -3497,9 +3497,9 @@
         "available": true
       },
       "XL||Heather Deep Teal": {
-        "sku": "TFF-009-XL-HEATHER-DEEP-TEAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-XL-HEATHER-DEEP-TEAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "XL",
           "color": "Heather Deep Teal"
@@ -3507,9 +3507,9 @@
         "available": true
       },
       "XL||Heather Dusty Blue": {
-        "sku": "TFF-009-XL-HEATHER-DUSTY-BLUE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-XL-HEATHER-DUSTY-BLUE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "XL",
           "color": "Heather Dusty Blue"
@@ -3517,9 +3517,9 @@
         "available": true
       },
       "XL||Heather Mauve": {
-        "sku": "TFF-009-HEATHER-MAUVE-XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-HEATHER-MAUVE-XL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Heather Mauve",
           "size": "XL"
@@ -3527,9 +3527,9 @@
         "available": true
       },
       "XL||Heather True Royal": {
-        "sku": "TFF-009-XL-HEATHER-TRUE-ROYAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-XL-HEATHER-TRUE-ROYAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "XL",
           "color": "Heather True Royal"
@@ -3537,9 +3537,9 @@
         "available": true
       },
       "2XL||Heather Deep Teal": {
-        "sku": "TFF-009-2XL-HEATHER-DEEP-TEAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-HEATHER-DEEP-TEAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Heather Deep Teal"
@@ -3547,9 +3547,9 @@
         "available": true
       },
       "2XL||Heather Dusty Blue": {
-        "sku": "TFF-009-2XL-HEATHER-DUSTY-BLUE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-HEATHER-DUSTY-BLUE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Heather Dusty Blue"
@@ -3557,9 +3557,9 @@
         "available": true
       },
       "2XL||Heather Mauve": {
-        "sku": "TFF-009-2XL-HEATHER-MAUVE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-HEATHER-MAUVE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Heather Mauve"
@@ -3567,9 +3567,9 @@
         "available": true
       },
       "2XL||Heather True Royal": {
-        "sku": "TFF-009-2XL-HEATHER-TRUE-ROYAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-HEATHER-TRUE-ROYAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Heather True Royal"
@@ -3579,9 +3579,9 @@
     },
     "variants": [
       {
-        "sku": "TFF-009-M-SOLID-WHITE-BLEND",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-M-SOLID-WHITE-BLEND",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "M",
           "color": "Solid White Blend"
@@ -3589,9 +3589,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-L-SOLID-WHITE-BLEND",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-SOLID-WHITE-BLEND",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Solid White Blend"
@@ -3599,9 +3599,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-XL-SOLID-WHITE-BLEND",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-XL-SOLID-WHITE-BLEND",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "XL",
           "color": "Solid White Blend"
@@ -3609,9 +3609,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-2XL-SOLID-WHITE-BLEND",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-SOLID-WHITE-BLEND",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Solid White Blend"
@@ -3619,9 +3619,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-M-DARK-GREY-HEATHER",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-M-DARK-GREY-HEATHER",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "M",
           "color": "Dark Grey Heather"
@@ -3629,9 +3629,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-L-DARK-GREY-HEATHER",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-DARK-GREY-HEATHER",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Dark Grey Heather"
@@ -3639,9 +3639,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-XL-DARK-GREY-HEATHER",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-XL-DARK-GREY-HEATHER",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "XL",
           "color": "Dark Grey Heather"
@@ -3649,9 +3649,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-2XL-DARK-GREY-HEATHER",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-DARK-GREY-HEATHER",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Dark Grey Heather"
@@ -3659,9 +3659,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-S-DARK-GREY-HEATHER",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-DARK-GREY-HEATHER",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Dark Grey Heather"
@@ -3669,9 +3669,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-S-SOLID-WHITE-BLEND",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-SOLID-WHITE-BLEND",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Solid White Blend"
@@ -3679,9 +3679,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-S-HEATHER-DEEP-TEAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-HEATHER-DEEP-TEAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Heather Deep Teal"
@@ -3689,9 +3689,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-S-HEATHER-DUSTY-BLUE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-HEATHER-DUSTY-BLUE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Heather Dusty Blue"
@@ -3699,9 +3699,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-S-HEATHER-MAUVE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-HEATHER-MAUVE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Heather Mauve"
@@ -3709,9 +3709,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-S-HEATHER-TRUE-ROYAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-S-HEATHER-TRUE-ROYAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "S",
           "color": "Heather True Royal"
@@ -3719,9 +3719,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-M-HEATHER-DEEP-TEAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-M-HEATHER-DEEP-TEAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "M",
           "color": "Heather Deep Teal"
@@ -3729,9 +3729,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-M-HEATHER-MAUVE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-M-HEATHER-MAUVE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "M",
           "color": "Heather Mauve"
@@ -3739,9 +3739,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-M-HEATHER-TRUE-ROYAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-M-HEATHER-TRUE-ROYAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "M",
           "color": "Heather True Royal"
@@ -3749,9 +3749,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-L-HEATHER-DEEP-TEAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-HEATHER-DEEP-TEAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Heather Deep Teal"
@@ -3759,9 +3759,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-L-HEATHER-DUSTY-BLUE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-HEATHER-DUSTY-BLUE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Heather Dusty Blue"
@@ -3769,9 +3769,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-L-HEATHER-MAUVE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-HEATHER-MAUVE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Heather Mauve"
@@ -3779,9 +3779,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-L-HEATHER-TRUE-ROYAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-L-HEATHER-TRUE-ROYAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "L",
           "color": "Heather True Royal"
@@ -3789,9 +3789,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-XL-HEATHER-DEEP-TEAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-XL-HEATHER-DEEP-TEAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "XL",
           "color": "Heather Deep Teal"
@@ -3799,9 +3799,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-XL-HEATHER-DUSTY-BLUE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-XL-HEATHER-DUSTY-BLUE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "XL",
           "color": "Heather Dusty Blue"
@@ -3809,9 +3809,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-HEATHER-MAUVE-XL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-HEATHER-MAUVE-XL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "color": "Heather Mauve",
           "size": "XL"
@@ -3819,9 +3819,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-XL-HEATHER-TRUE-ROYAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-XL-HEATHER-TRUE-ROYAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "XL",
           "color": "Heather True Royal"
@@ -3829,9 +3829,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-2XL-HEATHER-DEEP-TEAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-HEATHER-DEEP-TEAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Heather Deep Teal"
@@ -3839,9 +3839,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-2XL-HEATHER-DUSTY-BLUE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-HEATHER-DUSTY-BLUE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Heather Dusty Blue"
@@ -3849,9 +3849,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-2XL-HEATHER-MAUVE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-HEATHER-MAUVE",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Heather Mauve"
@@ -3859,9 +3859,9 @@
         "available": true
       },
       {
-        "sku": "TFF-009-2XL-HEATHER-TRUE-ROYAL",
-        "price": 29.99,
-        "price_cents": 2999,
+        "sku": "TTF-009-2XL-HEATHER-TRUE-ROYAL",
+        "price": 34.99,
+        "price_cents": 3499,
         "options": {
           "size": "2XL",
           "color": "Heather True Royal"
@@ -3870,11 +3870,11 @@
       }
     ]
   },
-  "TFF-010": {
-    "product_id": "TFF-010",
+  "TTF-010": {
+    "product_id": "TTF-010",
     "name": "Navy Cross and Circular Emblem Capri Leggings | Religious Symbol Leggings",
-    "price": 39.99,
-    "price_cents": 3999,
+    "price": 44.99,
+    "price_cents": 4499,
     "option_names": [
       "size",
       "color"
@@ -3893,9 +3893,9 @@
     },
     "variant_index": {
       "XS||White stitching": {
-        "sku": "TFF-010-XS-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-010-XS-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "XS",
           "color": "White stitching"
@@ -3903,9 +3903,9 @@
         "available": true
       },
       "S||White stitching": {
-        "sku": "TFF-010-S-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-010-S-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "S",
           "color": "White stitching"
@@ -3913,9 +3913,9 @@
         "available": true
       },
       "M||White stitching": {
-        "sku": "TFF-010-M-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-010-M-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "M",
           "color": "White stitching"
@@ -3923,9 +3923,9 @@
         "available": true
       },
       "L||White stitching": {
-        "sku": "TFF-010-L-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-010-L-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "L",
           "color": "White stitching"
@@ -3933,9 +3933,9 @@
         "available": true
       },
       "XL||White stitching": {
-        "sku": "TFF-010-XL-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-010-XL-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "XL",
           "color": "White stitching"
@@ -3945,9 +3945,9 @@
     },
     "variants": [
       {
-        "sku": "TFF-010-XS-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-010-XS-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "XS",
           "color": "White stitching"
@@ -3955,9 +3955,9 @@
         "available": true
       },
       {
-        "sku": "TFF-010-S-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-010-S-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "S",
           "color": "White stitching"
@@ -3965,9 +3965,9 @@
         "available": true
       },
       {
-        "sku": "TFF-010-M-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-010-M-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "M",
           "color": "White stitching"
@@ -3975,9 +3975,9 @@
         "available": true
       },
       {
-        "sku": "TFF-010-L-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-010-L-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "L",
           "color": "White stitching"
@@ -3985,9 +3985,9 @@
         "available": true
       },
       {
-        "sku": "TFF-010-XL-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-010-XL-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "XL",
           "color": "White stitching"
@@ -3996,11 +3996,11 @@
       }
     ]
   },
-  "TFF-011": {
-    "product_id": "TFF-011",
+  "TTF-011": {
+    "product_id": "TTF-011",
     "name": "Navy Cross and Circular Emblem Capri Leggings | Religious Symbol Leggings",
-    "price": 39.99,
-    "price_cents": 3999,
+    "price": 44.99,
+    "price_cents": 4499,
     "option_names": [
       "size",
       "color"
@@ -4019,9 +4019,9 @@
     },
     "variant_index": {
       "XS||White stitching": {
-        "sku": "TFF-011-XS-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-011-XS-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "XS",
           "color": "White stitching"
@@ -4029,9 +4029,9 @@
         "available": true
       },
       "S||White stitching": {
-        "sku": "TFF-011-S-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-011-S-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "S",
           "color": "White stitching"
@@ -4039,9 +4039,9 @@
         "available": true
       },
       "M||White stitching": {
-        "sku": "TFF-011-M-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-011-M-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "M",
           "color": "White stitching"
@@ -4049,9 +4049,9 @@
         "available": true
       },
       "L||White stitching": {
-        "sku": "TFF-011-L-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-011-L-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "L",
           "color": "White stitching"
@@ -4059,9 +4059,9 @@
         "available": true
       },
       "XL||White stitching": {
-        "sku": "TFF-011-XL-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-011-XL-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "XL",
           "color": "White stitching"
@@ -4071,9 +4071,9 @@
     },
     "variants": [
       {
-        "sku": "TFF-011-XS-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-011-XS-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "XS",
           "color": "White stitching"
@@ -4081,9 +4081,9 @@
         "available": true
       },
       {
-        "sku": "TFF-011-S-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-011-S-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "S",
           "color": "White stitching"
@@ -4091,9 +4091,9 @@
         "available": true
       },
       {
-        "sku": "TFF-011-M-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-011-M-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "M",
           "color": "White stitching"
@@ -4101,9 +4101,9 @@
         "available": true
       },
       {
-        "sku": "TFF-011-L-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-011-L-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "L",
           "color": "White stitching"
@@ -4111,9 +4111,9 @@
         "available": true
       },
       {
-        "sku": "TFF-011-XL-WHITE-STITCHING",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-011-XL-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
           "size": "XL",
           "color": "White stitching"
