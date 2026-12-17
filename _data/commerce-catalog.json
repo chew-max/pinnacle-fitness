@@ -1030,11 +1030,11 @@
       }
     ]
   },
-  "TFF-005": {
-    "product_id": "TFF-005",
+  "TTF-005": {
+    "product_id": "TTF-005",
     "name": "Tattoos Fitness & Faith Tank Top | Stonewash Muscle Tee",
-    "price": 39.99,
-    "price_cents": 3999,
+    "price": 49.99,
+    "price_cents": 4999,
     "option_names": [
       "color",
       "size"
@@ -1054,9 +1054,9 @@
     },
     "variant_index": {
       "Ash Stone||XS": {
-        "sku": "TFF-005-ASH-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-ASH-STONE-XS",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XS"
@@ -1064,9 +1064,9 @@
         "available": true
       },
       "Ash Stone||XL": {
-        "sku": "TFF-005-ASH-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-ASH-STONE-XL",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XL"
@@ -1074,9 +1074,9 @@
         "available": true
       },
       "Black Stone||XS": {
-        "sku": "TFF-005-BLACK-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-BLACK-STONE-XS",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black Stone",
           "size": "XS"
@@ -1084,9 +1084,9 @@
         "available": true
       },
       "Black Stone||XL": {
-        "sku": "TFF-005-BLACK-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-BLACK-STONE-XL",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black Stone",
           "size": "XL"
@@ -1094,9 +1094,9 @@
         "available": true
       },
       "Ash Stone||M": {
-        "sku": "TFF-005-ASH-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-ASH-STONE-M",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "M"
@@ -1104,9 +1104,9 @@
         "available": true
       },
       "Black Stone||M": {
-        "sku": "TFF-005-BLACK-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-BLACK-STONE-M",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black Stone",
           "size": "M"
@@ -1114,9 +1114,9 @@
         "available": true
       },
       "Black Stone||L": {
-        "sku": "TFF-005-BLACK-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-BLACK-STONE-L",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black Stone",
           "size": "L"
@@ -1124,9 +1124,9 @@
         "available": true
       },
       "Ash Stone||S": {
-        "sku": "TFF-005-ASH-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-ASH-STONE-S",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "S"
@@ -1134,9 +1134,9 @@
         "available": true
       },
       "Ash Stone||L": {
-        "sku": "TFF-005-ASH-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-ASH-STONE-L",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "L"
@@ -1144,9 +1144,9 @@
         "available": true
       },
       "Black Stone||S": {
-        "sku": "TFF-005-BLACK-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-BLACK-STONE-S",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black Stone",
           "size": "S"
@@ -1156,9 +1156,9 @@
     },
     "variants": [
       {
-        "sku": "TFF-005-ASH-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-ASH-STONE-XS",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XS"
@@ -1166,9 +1166,9 @@
         "available": true
       },
       {
-        "sku": "TFF-005-ASH-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-ASH-STONE-XL",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "XL"
@@ -1176,9 +1176,9 @@
         "available": true
       },
       {
-        "sku": "TFF-005-BLACK-STONE-XS",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-BLACK-STONE-XS",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black Stone",
           "size": "XS"
@@ -1186,9 +1186,9 @@
         "available": true
       },
       {
-        "sku": "TFF-005-BLACK-STONE-XL",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-BLACK-STONE-XL",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black Stone",
           "size": "XL"
@@ -1196,9 +1196,9 @@
         "available": true
       },
       {
-        "sku": "TFF-005-ASH-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-ASH-STONE-M",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "M"
@@ -1206,9 +1206,9 @@
         "available": true
       },
       {
-        "sku": "TFF-005-BLACK-STONE-M",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-BLACK-STONE-M",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black Stone",
           "size": "M"
@@ -1216,9 +1216,9 @@
         "available": true
       },
       {
-        "sku": "TFF-005-BLACK-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-BLACK-STONE-L",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black Stone",
           "size": "L"
@@ -1226,9 +1226,9 @@
         "available": true
       },
       {
-        "sku": "TFF-005-ASH-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-ASH-STONE-S",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "S"
@@ -1236,9 +1236,9 @@
         "available": true
       },
       {
-        "sku": "TFF-005-ASH-STONE-L",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-ASH-STONE-L",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Ash Stone",
           "size": "L"
@@ -1246,9 +1246,9 @@
         "available": true
       },
       {
-        "sku": "TFF-005-BLACK-STONE-S",
-        "price": 39.99,
-        "price_cents": 3999,
+        "sku": "TTF-005-BLACK-STONE-S",
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black Stone",
           "size": "S"
@@ -1484,127 +1484,127 @@
       }
     ]
   },
-  "TFF-007": {
-    "product_id": "TFF-007",
+  "TTF-007": {
+    "product_id": "TTF-007",
     "name": "Navy Cross and Circular Emblem Capri Leggings | Religious Symbol Leggings",
-    "price": 49.99,
-    "price_cents": 4999,
+    "price": 44.99,
+    "price_cents": 4499,
     "option_names": [
-      "color",
-      "size"
+      "size",
+      "color"
     ],
     "option_values": {
-      "color": [
+      "size": [
         "XS",
         "S",
         "M",
         "L",
         "XL"
       ],
-      "size": [
+      "color": [
         "White stitching"
       ]
     },
     "variant_index": {
       "XS||White stitching": {
-        "sku": "TFF-007-XS-WHITE-STITCHING",
-        "price": 49.99,
-        "price_cents": 4999,
+        "sku": "TTF-007-XS-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
-          "color": "XS",
-          "size": "White stitching"
+          "size": "XS",
+          "color": "White stitching"
         },
         "available": true
       },
       "S||White stitching": {
-        "sku": "TFF-007-S-WHITE-STITCHING",
-        "price": 49.99,
-        "price_cents": 4999,
+        "sku": "TTF-007-S-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
-          "color": "S",
-          "size": "White stitching"
+          "size": "S",
+          "color": "White stitching"
         },
         "available": true
       },
       "M||White stitching": {
-        "sku": "TFF-007-M-WHITE-STITCHING",
-        "price": 49.99,
-        "price_cents": 4999,
+        "sku": "TTF-007-M-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
-          "color": "M",
-          "size": "White stitching"
+          "size": "M",
+          "color": "White stitching"
         },
         "available": true
       },
       "L||White stitching": {
-        "sku": "TFF-007-L-WHITE-STITCHING",
-        "price": 49.99,
-        "price_cents": 4999,
+        "sku": "TTF-007-L-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
-          "color": "L",
-          "size": "White stitching"
+          "size": "L",
+          "color": "White stitching"
         },
         "available": true
       },
       "XL||White stitching": {
-        "sku": "TFF-007-XL-WHITE-STITCHING",
-        "price": 49.99,
-        "price_cents": 4999,
+        "sku": "TTF-007-XL-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
-          "color": "XL",
-          "size": "White stitching"
+          "size": "XL",
+          "color": "White stitching"
         },
         "available": true
       }
     },
     "variants": [
       {
-        "sku": "TFF-007-XS-WHITE-STITCHING",
-        "price": 49.99,
-        "price_cents": 4999,
+        "sku": "TTF-007-XS-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
-          "color": "XS",
-          "size": "White stitching"
+          "size": "XS",
+          "color": "White stitching"
         },
         "available": true
       },
       {
-        "sku": "TFF-007-S-WHITE-STITCHING",
-        "price": 49.99,
-        "price_cents": 4999,
+        "sku": "TTF-007-S-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
-          "color": "S",
-          "size": "White stitching"
+          "size": "S",
+          "color": "White stitching"
         },
         "available": true
       },
       {
-        "sku": "TFF-007-M-WHITE-STITCHING",
-        "price": 49.99,
-        "price_cents": 4999,
+        "sku": "TTF-007-M-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
-          "color": "M",
-          "size": "White stitching"
+          "size": "M",
+          "color": "White stitching"
         },
         "available": true
       },
       {
-        "sku": "TFF-007-L-WHITE-STITCHING",
-        "price": 49.99,
-        "price_cents": 4999,
+        "sku": "TTF-007-L-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
-          "color": "L",
-          "size": "White stitching"
+          "size": "L",
+          "color": "White stitching"
         },
         "available": true
       },
       {
-        "sku": "TFF-007-XL-WHITE-STITCHING",
-        "price": 49.99,
-        "price_cents": 4999,
+        "sku": "TTF-007-XL-WHITE-STITCHING",
+        "price": 44.99,
+        "price_cents": 4499,
         "options": {
-          "color": "XL",
-          "size": "White stitching"
+          "size": "XL",
+          "color": "White stitching"
         },
         "available": true
       }
