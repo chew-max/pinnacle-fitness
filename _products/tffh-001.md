@@ -48,17 +48,19 @@ images:
 short_description: >
   For the tatted soul with faith.
 
-description: >
+description: |
   A bold statement for tattoo lovers, gym regulars, and anyone who carries their values visibly. “Tattoos, Fitness, Faith” brings three personal anchors together on a clean, high-profile foam trucker hat. The structured front keeps the message sharp, while the breathable mesh back and adjustable snap make it easy to wear from tattoo appointments to training sessions, weekend errands, or time spent at church. It has the grounded, unapologetic feel of ink, discipline, and belief—made to live in your everyday rotation.
 
-  Product features
+  ### Product features
+
   - Structured five-panel, high-profile design with a seamless foam front
   - 100% polyester construction with a breathable mesh back
   - Thick, substantial fabric laminated with high-density, non-toxic foam
   - Pre-curved visor with eight rows of stitching
   - Adjustable plastic snap closure; one size fits most
 
-  Care instructions
+  ### Care instructions
+
   - Use warm water and dish soap and clean spots off your hat. It's not necessary to soak the whole item. For hard to clean spots use a soft bristled brush.
 
 seo_description: >
