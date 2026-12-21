@@ -61,7 +61,7 @@ collections:
     
   - handle: hats
     title: "HATS"
-    description: "Everyday hats and appareL."
+    description: "Everyday hats and apparel."
     image: ""   
     
   - handle: shirts
@@ -76,7 +76,12 @@ collections:
     
   - handle: leggings
     title: "LEGGINGS"
-    description: "Everyday tanks and apparel."
+    description: "Everyday leggings and apparel."
+    image: ""   
+    
+  - handle: hoodies
+    title: "Hoodies"
+    description: "Everyday hoodies and apparel."
     image: ""   
     
   - handle: faith-and-fitness
