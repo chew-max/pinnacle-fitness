@@ -4457,5 +4457,194 @@
         "available": true
       }
     ]
+  },
+  "GPP-004": {
+    "product_id": "GPP-004",
+    "name": "God Put Faith in Struggle Mineral Wash Frayed-Hem Hoodie",
+    "price": 59.99,
+    "price_cents": 5999,
+    "option_names": [
+      "size",
+      "color"
+    ],
+    "option_values": {
+      "size": [
+        "M",
+        "L",
+        "XL",
+        "S",
+        "2XL",
+        "4XL",
+        "5XL",
+        "3XL"
+      ],
+      "color": [
+        "Ash"
+      ]
+    },
+    "variant_index": {
+      "M||Ash": {
+        "sku": "GPP-004-M-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "M",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      "L||Ash": {
+        "sku": "GPP-004-L-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "L",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      "XL||Ash": {
+        "sku": "GPP-004-ASH-XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Ash",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "S||Ash": {
+        "sku": "GPP-004-S-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "S",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      "2XL||Ash": {
+        "sku": "GPP-004-2XL-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "2XL",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      "4XL||Ash": {
+        "sku": "GPP-004-4XL-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "4XL",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      "5XL||Ash": {
+        "sku": "GPP-004-5XL-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "5XL",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      "3XL||Ash": {
+        "sku": "GPP-004-ASH-3XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Ash",
+          "size": "3XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "GPP-004-M-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "M",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      {
+        "sku": "GPP-004-L-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "L",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      {
+        "sku": "GPP-004-ASH-XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Ash",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "GPP-004-S-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "S",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      {
+        "sku": "GPP-004-2XL-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "2XL",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      {
+        "sku": "GPP-004-4XL-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "4XL",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      {
+        "sku": "GPP-004-5XL-ASH",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "5XL",
+          "color": "Ash"
+        },
+        "available": true
+      },
+      {
+        "sku": "GPP-004-ASH-3XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Ash",
+          "size": "3XL"
+        },
+        "available": true
+      }
+    ]
   }
 }
